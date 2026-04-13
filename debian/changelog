@@ -1,5 +1,8 @@
-python-google-crc32c (1.8.0-0+pexip24u1) pexip; urgency=medium
+python-google-crc32c (1.8.0-1+pexip25u1) pexip-trixie; urgency=medium
 
   * Prepare Pexip Packaging
+  * We do not build the compiled version of the module as this is
+    not used any performance sensitive pathway, we just use the
+    native Python version.
 
  -- Mark Hymers <mark.hymers@pexip.com>  Mon, 13 Apr 2026 13:02:53 +0000
