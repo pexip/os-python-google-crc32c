@@ -1,5 +1,5 @@
 Source: python-google-crc32c
-Section: unknown
+Section: python
 Priority: optional
 Maintainer: Pexip AS <packaging@pexip.com>
 Rules-Requires-Root: no
@@ -9,7 +9,7 @@ Build-Depends:
  python3-setuptools,
  python3-all,
 Standards-Version: 4.7.2
-Homepage: <insert the upstream URL, if relevant>
+Homepage: https://github.com/googleapis/python-crc32c
 Vcs-Browser: https://github.com/pexip/os-python-google-crc32c
 Vcs-Git: https://github.com/pexip/os-python-google-crc32c.git
 
@@ -18,10 +18,8 @@ Architecture: all
 Depends:
  ${python3:Depends},
  ${misc:Depends},
-Suggests:
- python-python-google-crc32c-doc,
-Description: <insert up to 60 chars description> (Python 3)
- <Insert long description, indented with spaces.>
+Description: Google implementation of the CRC32C hashing algorithm
+ This package wraps the google/crc32c hardware-based implementation of the
+ CRC32C hashing algorithm
  .
  This package installs the library for Python 3.
-
